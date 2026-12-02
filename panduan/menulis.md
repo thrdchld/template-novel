@@ -1,6 +1,14 @@
 # Panduan: Menulis Satu Bab (FASE menulis)
 
-Perintah: `BAB [n]`. Pastikan STATE tidak sedang MENUNGGU PERSETUJUAN.
+Perintah: `BAB [n]`.
+
+## Prasyarat (periksa dulu, semua harus terpenuhi)
+1. STATE FASE = menulis (atau revisi dengan izin pengguna).
+2. Persiapan sudah disetujui: `catatan/bible.md`, `catatan/outline.md`, `catatan/pelacak.md` terisi, bukan template kosong.
+3. `catatan/outline.md` punya baris untuk bab n yang terisi (tujuan, kejadian utama).
+4. n sama dengan BAB BERIKUTNYA di STATE (kecuali pengguna secara eksplisit meminta lain).
+5. STATE tidak sedang MENUNGGU PERSETUJUAN.
+Jika salah satu belum terpenuhi: **jangan menulis bab.** Sebutkan syarat yang belum terpenuhi dan arahkan ke langkah yang benar (mis. panduan/persiapan.md atau panduan/diskusi.md).
 
 ## Langkah
 1. STATE: LANGKAH SAAT INI = "menulis bab n". Commit kecil jika alat bisa.

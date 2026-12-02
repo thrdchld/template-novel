@@ -27,7 +27,11 @@ Jangan ubah isi TERKUNCI tanpa persetujuan eksplisit.
 Pada `KUNCI IDE`: tampilkan Buku Keputusan, premis, kerangka cerita, daftar subplot dan arc kasar. Minta persetujuan. Setelah setuju: STATE FASE = persiapan, commit `diskusi: ide dikunci`.
 
 ## Diskusi di tengah proyek
-`DISKUSI [topik]` boleh kapan saja. Sebelum keputusan baru berlaku, jelaskan bab dan catatan yang terdampak, lalu jalankan panduan/revisi.md. Perbarui keputusan.md setelah disetujui.
+`DISKUSI [topik]` boleh kapan saja. Bedakan tiga jenis:
+1. **Diskusi tanpa keputusan** (alternatif judul, gaya dialog, menjajaki ide): cukup bicara. Catat di keputusan.md hanya jika pengguna meminta, sebagai SEMENTARA atau PERTANYAAN TERBUKA.
+2. **Usulan keputusan baru** yang tidak menyentuh bab yang sudah ada: catat di keputusan.md setelah persetujuan, lalu perbarui catatan terkait.
+3. **Mengubah hal yang TERKUNCI atau yang sudah tertulis di bab**: jelaskan dulu bab dan catatan yang terdampak, lalu jalankan panduan/revisi.md. Hanya jenis ini yang memerlukan pemeriksaan dampak revisi.
+Jika tidak yakin termasuk jenis mana, tanya pengguna.
 
 ## Percobaan gaya (opsional)
 Satu adegan 150-300 kata berlabel "PERCOBAAN GAYA, BUKAN BAB", hanya di chat. Gaya yang disetujui masuk `catatan/gaya.md`.

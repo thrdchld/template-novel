@@ -20,7 +20,7 @@ Repo ini adalah "otak" proyek novelmu. AI membaca dan menulis catatan di sini, j
 
 > Repo: [LINK REPO]. Baca AGENT.md lalu STATE.md, lanjutkan.
 
-3. Pertama kali, agen akan menguji izin tulis lalu menanyakan posisimu (baru ide, sudah ada premis, atau sudah lengkap).
+3. Pertama kali, agen menanyakan posisimu (baru ide, sudah ada premis, atau sudah lengkap). Uji izin tulis hanya dilakukan jika kamu mengizinkan.
 4. Tiap bab: agen menulis draf, kamu setujui atau minta revisi. Kamu tidak perlu mengurus file.
 
 ## Perintah
