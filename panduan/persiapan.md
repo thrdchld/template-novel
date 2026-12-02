@@ -1,6 +1,6 @@
 # Panduan: Persiapan (FASE persiapan)
 
-Tujuan: mengisi semua catatan sebelum bab 1. Lewati yang sudah terjawab di keputusan.md. Maksimal 3-4 pertanyaan per giliran; jika pengguna belum tahu, tawarkan 2-3 pilihan.
+Tujuan: mengisi semua catatan sebelum bab 1. Lewati yang sudah terjawab di catatan/keputusan.md. Maksimal 3-4 pertanyaan per giliran; jika pengguna belum tahu, tawarkan 2-3 pilihan.
 
 ## Yang harus terkumpul
 A. Dasar: genre, target pembaca, tema, nada, sudut pandang, bahasa dan gaya, tingkat konten dewasa.
@@ -14,7 +14,7 @@ H. Gaya: 1-2 paragraf contoh yang disetujui + kebiasaan yang harus dihindari (ka
 I. Web novel: pola hook akhir bab yang disukai; ritme rilis (opsional, catat di STATE).
 
 ## File yang diisi (template sudah ada di catatan/)
-bible.md, tokoh/[nama].md (salin dari `tokoh/_TEMPLATE.md`), outline.md (arc dan bab, lengkap dengan kolom subplot dan hook), arc.md, subplot.md, gaya.md, pelacak.md (kondisi awal), indeks-entitas.md (nama awal).
+catatan/bible.md, tokoh/[nama].md (salin dari `tokoh/_TEMPLATE.md`), catatan/outline.md (arc dan bab, lengkap dengan kolom subplot dan hook), catatan/arc.md, catatan/subplot.md, catatan/gaya.md, catatan/pelacak.md (kondisi awal), catatan/indeks-entitas.md (nama awal).
 
 ## Aturan outline
 - Tiap bab satu baris: ID | arc | tujuan | kejadian utama | tokoh | lokasi | subplot disentuh | hook akhir | status.

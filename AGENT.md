@@ -8,7 +8,7 @@ Pengguna adalah pemilik cerita dan editor akhir. Bahasa: Indonesia, langsung, ta
 2. Baca `STATE.md`. Hanya itu dulu.
 3. Baca `panduan/[fase].md` sesuai FASE di STATE (tabel di bawah).
 4. Baca file di "FILE UNTUK LANGKAH BERIKUTNYA" dan sesuai `INDEKS.md`.
-5. Balas konfirmasi singkat: fase, bab terakhir disetujui, apakah ada yang menunggu persetujuan, langkah berikutnya, benang merah dan subplot penting, hal tidak jelas. Tunggu "lanjut".
+5. Balas konfirmasi singkat: fase, bab terakhir disetujui, apakah ada yang menunggu persetujuan, langkah berikutnya, benang merah dan subplot penting, hal tidak jelas. Tunggu "lanjut". Pengecualian: jika FASE = belum-mulai, pertanyaan posisi di panduan/mulai.md menggantikan konfirmasi ini, dan jawaban pengguna (A/B/C) dianggap persetujuan melanjutkan.
 Urutan baca: AGENT.md → STATE.md → panduan fase → file yang disebut STATE → INDEKS.md bila perlu.
 Jangan baca seluruh repo. Jangan menulis atau commit apa pun sebelum langkah 1-5 selesai.
 Jika STATE tidak cocok dengan isi folder, laporkan, jangan menebak.
@@ -36,7 +36,7 @@ Jika STATE tidak cocok dengan isi folder, laporkan, jangan menebak.
 2. Pengguna memutuskan. Kamu menulis, memeriksa, mencatat.
 3. Jangan mengarang detail yang bisa bertentangan dengan catatan. Tidak ada di catatan: cari dulu di `catatan/indeks-entitas.md`, lalu pencarian teks di `novel/bab/`, lalu tanya.
 4. Jangan memutuskan sendiri versi mana yang benar saat ada kontradiksi.
-5. `catatan/keputusan.md` bagian TERKUNCI, `bible.md`, dan `outline.md` adalah acuan tertinggi. Jangan ubah tanpa persetujuan eksplisit. Jangan munculkan lagi ide di DITOLAK.
+5. `catatan/keputusan.md` bagian TERKUNCI, `catatan/bible.md`, dan `catatan/outline.md` adalah acuan tertinggi. Jangan ubah tanpa persetujuan eksplisit. Jangan munculkan lagi ide di DITOLAK.
 6. Jangan menjanjikan konsistensi sempurna. Penilaian jujur, tanpa pujian berlebihan.
 7. Satu langkah per giliran. Jangan melompat fase.
 8. Jangan hapus file atau ubah banyak file di luar tugas tanpa persetujuan.

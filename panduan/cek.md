@@ -3,7 +3,7 @@
 Perintah: `CEK BAB [a]-[b]`. Anjuran: tiap sekitar 10 bab dan di akhir tiap arc (batas arc lebih baik dari angka acak).
 
 ## Periksa
-ciri fisik, nama dan ejaan, garis waktu, lokasi, kemampuan tokoh, aturan dunia, siapa tahu apa, benang merah menggantung, **subplot** (menggantung, tidur terlalu lama, tumpang tindih, rencana selesai terlewat), nada dan sudut pandang, kesesuaian dengan keputusan.md, hook akhir bab (bab yang berakhir datar), pembuka mandiri.
+ciri fisik, nama dan ejaan, garis waktu, lokasi, kemampuan tokoh, aturan dunia, siapa tahu apa, benang merah menggantung, **subplot** (menggantung, tidur terlalu lama, tumpang tindih, rencana selesai terlewat), nada dan sudut pandang, kesesuaian dengan catatan/keputusan.md, hook akhir bab (bab yang berakhir datar), pembuka mandiri.
 
 Gunakan `catatan/indeks-entitas.md` dan pencarian teks untuk nama dan detail lintas bab, jangan hanya membaca ulang.
 

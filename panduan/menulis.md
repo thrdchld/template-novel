@@ -21,10 +21,10 @@ Jika salah satu belum terpenuhi: **jangan menulis bab.** Sebutkan syarat yang be
    - tidak ada tokoh yang tahu hal yang belum ia ketahui?
    - tidak melanggar TERKUNCI/DITOLAK?
    - nama, ejaan, istilah sesuai glosarium dan indeks-entitas?
-   - sudut pandang dan gaya sesuai gaya.md?
+   - sudut pandang dan gaya sesuai catatan/gaya.md?
    - **pembuka mandiri**: awal bab mengingatkan situasi secara halus tanpa mengulang ringkasan?
    - **hook akhir**: bab ditutup dengan dorongan lanjut (pertanyaan, kejutan, keputusan) sesuai kolom hook?
-6. Tulis di commit status draf: ringkasan bab (ringkasan.md), usulan pembaruan pelacak/subplot/bible/tokoh/indeks-entitas, ditandai "usulan". STATE: MENUNGGU PERSETUJUAN = bab n (draf). Commit `bab n: draf (menunggu persetujuan)`.
+6. Tulis di commit status draf: ringkasan bab (catatan/ringkasan.md), usulan pembaruan pelacak/subplot/bible/tokoh/indeks-entitas, ditandai "usulan". STATE: MENUNGGU PERSETUJUAN = bab n (draf). Commit `bab n: draf (menunggu persetujuan)`.
 7. Tampilkan ke pengguna: teks bab (atau tautan file jika sangat panjang), RINGKASAN (3-5 kalimat), PEMBARUAN CATATAN, PERINGATAN ("tidak ada" jika kosong). Tanya: "Setuju, atau ada yang direvisi?" Berhenti.
 8. Setelah setuju: status bab `disetujui`; finalkan pelacak, subplot (TERAKHIR MUNCUL, kondisi), arc, bible, tokoh, indeks-entitas, outline (status selesai); STATE: BAB TERAKHIR DISETUJUI = n, BAB BERIKUTNYA, KATA BAB TERAKHIR, MENUNGGU = tidak, FILE UNTUK LANGKAH BERIKUTNYA. Commit `bab n: disetujui`; push jika git CLI.
 9. Perubahan kecil: edit dan tampilkan lagi. Perubahan besar: panduan/revisi.md.
@@ -41,7 +41,7 @@ Hanya jika pengguna meminta. Maksimal 3 bab draf berturut-turut tanpa persetujua
 ```
 ---
 id: 0001
-urutan: 1          (mengikuti outline.md)
+urutan: 1          (mengikuti catatan/outline.md)
 arc: 1
 judul:
 status: draf       (draf | disetujui)

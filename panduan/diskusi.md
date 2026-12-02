@@ -28,8 +28,8 @@ Pada `KUNCI IDE`: tampilkan Buku Keputusan, premis, kerangka cerita, daftar subp
 
 ## Diskusi di tengah proyek
 `DISKUSI [topik]` boleh kapan saja. Bedakan tiga jenis:
-1. **Diskusi tanpa keputusan** (alternatif judul, gaya dialog, menjajaki ide): cukup bicara. Catat di keputusan.md hanya jika pengguna meminta, sebagai SEMENTARA atau PERTANYAAN TERBUKA.
-2. **Usulan keputusan baru** yang tidak menyentuh bab yang sudah ada: catat di keputusan.md setelah persetujuan, lalu perbarui catatan terkait.
+1. **Diskusi tanpa keputusan** (alternatif judul, gaya dialog, menjajaki ide): cukup bicara. Catat di catatan/keputusan.md hanya jika pengguna meminta, sebagai SEMENTARA atau PERTANYAAN TERBUKA.
+2. **Usulan keputusan baru** yang tidak menyentuh bab yang sudah ada: catat di catatan/keputusan.md setelah persetujuan, lalu perbarui catatan terkait.
 3. **Mengubah hal yang TERKUNCI atau yang sudah tertulis di bab**: jelaskan dulu bab dan catatan yang terdampak, lalu jalankan panduan/revisi.md. Hanya jenis ini yang memerlukan pemeriksaan dampak revisi.
 Jika tidak yakin termasuk jenis mana, tanya pengguna.
 
@@ -37,4 +37,4 @@ Jika tidak yakin termasuk jenis mana, tanya pengguna.
 Satu adegan 150-300 kata berlabel "PERCOBAAN GAYA, BUKAN BAB", hanya di chat. Gaya yang disetujui masuk `catatan/gaya.md`.
 
 ## Umpan balik pembaca (opsional)
-Jika pengguna menempelkan komentar pembaca, petakan sebagai usulan di keputusan.md (SEMENTARA atau PERTANYAAN TERBUKA). Jangan ubah cerita otomatis.
+Jika pengguna menempelkan komentar pembaca, petakan sebagai usulan di catatan/keputusan.md (SEMENTARA atau PERTANYAAN TERBUKA). Jangan ubah cerita otomatis.
